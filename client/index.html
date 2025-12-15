@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reqres Clone</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .user { border: 1px solid #ccc; padding: 10px; margin: 5px 0; }
+  </style>
+</head>
+<body>
+  <h1>Reqres Clone</h1>
+
+  <h2>Список пользователей</h2>
+  <div id="user-list"></div>
+
+  <h2>Добавить пользователя</h2>
+  <form id="user-form">
+    <input type="text" id="name" placeholder="Name" required />
+    <input type="text" id="job" placeholder="Job" required />
+    <button type="submit">Добавить</button>
+  </form>
+
+  <h2>Результат POST-запроса</h2>
+  <pre id="post-result"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
